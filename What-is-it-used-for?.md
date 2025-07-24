@@ -4,5 +4,5 @@ All natural sounds in the ocean consist of multiple frequencies with varying int
 
 
 
-![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Combinedfrequencies.PNG)
+![](Combinedfrequencies.PNG)
 
