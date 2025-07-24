@@ -11,8 +11,14 @@ This is an example of a spectrograph (Figure 1) generated using the Remora. At l
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/031724spectragraph.PNG)
 
+<sub> **Figure 2: Shows a day where a lot of ships passed by our site on March 19, 2024.** FIX NOT RIGHT GRAPH
+
 This is another example graph (Figure 2), the data shows that on March 27, 2024 there were about 11 ships that passed the Channel Islands. Imagine if you heard that many airplanes pass by you each day. How can you be productive when all of these ships are passing at almost every moment of the day? 
 
 
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Combinedfrequencies500.PNG)
+
+<sub> **Figure 3: Shows a line graph that was created using the PSD averages from the remora. It shows average psd levels from our first CINMS deployment.** 
+
+In Figure 3, we show an example of a line graph created from the average Power Spectral Density (PSD) data produced by the Remora. The graph is plotted with frequency (Hz) on the x-axis and PSD levels on the y-axis. We typically focus on lower frequencies (10–100 Hz), as these are the frequencies commonly produced by ships. Additionally, blue whales also vocalize within these lower frequencies. As shown on the graph, the PSD levels are higher in the lower frequency range (left side), indicating stronger signals in that range.
