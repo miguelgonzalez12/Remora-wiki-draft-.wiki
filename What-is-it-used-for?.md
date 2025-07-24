@@ -2,11 +2,7 @@ TriHyb was developed to detect spectrum levels at different frequencies around t
 
 All natural sounds in the ocean consist of multiple frequencies with varying intensities (spectrum levels). Sounds emitted by ships, however, produce persistent high-intensity spectrum levels, disrupting the ocean's natural soundscape. Researchers use visualization tools like Long-Term Spectral Averages (LTSAs) and spectrograms to analyze and display the strength of different frequencies over time.
 
-![](Combinedfrequencies.PNG)
 
-![](/Remora-wiki-draft/Combinedfrequencies.PNG)
-Combinedfrequencies.PNG
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Combinedfrequencies.PNG)
 
-https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/image%20(5).png
