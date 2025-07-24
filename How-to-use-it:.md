@@ -1,2 +1,5 @@
-Step 1: Add TriHyb Remora to Triton 
+### Step 1: Add TriHyb Remora to Triton 
 Learn how to download or clone the Triton repository with the TriHyb Remora repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#S1) and how to [add the Remora to Triton](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#step-4-add-remoras).
+
+### Step 2: Open up Remora on Triton 
+In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, and select **Compute HMD Products**.
