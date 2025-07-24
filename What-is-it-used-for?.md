@@ -8,4 +8,6 @@ All natural sounds in the ocean consist of multiple frequencies with varying int
 
 This is an example of a spectrograph (figure 1) that is generated using the remora. At low frequencies loud noises have intense spectrum levels.The legend to the right of the graph (box A) shows the spectrum levels, bright yellow being the loudest and dark blue being the lowest. The yellow lines (Box B) are ships that are passing by. As you can see, the intensity coming from the ship noise is bright yellow which is severe and can immensely disrupt the communication in the ocean. To give an example it is almost like an airplane flying over you, really loud and disruptive. In the smaller red box (Box C) you can see low spectrum levels which indicate humpback whale callings!
 
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/031724spectragraph.PNG)
+
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Combinedfrequencies500.PNG)
