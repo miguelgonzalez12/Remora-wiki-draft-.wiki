@@ -4,4 +4,7 @@ Learn how to download or clone the Triton repository with the TriHyb Remora repo
 ### Step 2: Open up Remora on Triton 
 In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, and select **Compute HMD Products**.
 
-![](
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Remorasnip.PNG)
+
+After opening, you will be shown a pop up that contains information on the HARP which is all on the tab **Metadata Compiler**. 
+
