@@ -6,5 +6,9 @@ In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, an
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Remorasnip.PNG)
 
-After opening, you will be shown a pop up that contains information on the HARP which is all on the tab **Metadata Compiler**. 
+After opening, you will be shown a pop up that contains information on the HARP which is all on the tab **Metadata Compiler**.
+
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/image.png)
+ 
 
