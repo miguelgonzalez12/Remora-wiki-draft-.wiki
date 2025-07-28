@@ -3,7 +3,7 @@ TriHyb was developed by the Marine Bioacoustics Research Collaborative to comput
 All natural sounds in the ocean consist of multiple frequencies with varying intensities (spectrum levels). Sounds emitted by ships, however, produce persistent high-intensity spectrum levels, disrupting the ocean's natural soundscape. Researchers use visualization tools like spectrograms to analyze and display the amplitudes of different frequencies over time.
 
 
-![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/image(6)1029.PNG)
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1249.png)
 
 <sub>**Figure 1: an example of a spectrograph that is created through the TriHyb remora. The legend that shows spectrum level (PSD) is in the box labeled A. Box B shows what a ship looks like on the graph when passing through the site. Box C is an example of what a whale calling looks like on the graph.**
 
