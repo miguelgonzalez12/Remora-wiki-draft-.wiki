@@ -41,6 +41,10 @@ The picture above shows what a correctly formatted csv. file should look like. I
 * **Naming Authority:**
 * **Publisher Name:** Name of Publisher 
 
+If you look next to the Metadata Compiler you will see another tab, **Compute HMD**. This is where you can input which data you are using as well as where your data output goes.
+
+
+
 
 
  
