@@ -11,7 +11,9 @@ After opening, you will be shown a pop up that contains information on the HARP 
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1246.png)
 
-With the Metadata Compiler the user is able to input information on the HARPS they are looking at, the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from cvs. file**, which will grab information from any .csv file and import it into the corresponding section. It’s important that the headers on the file directly match with the ones on the Remora so that it can distribute the information correctly. 
+With the Metadata Compiler, the user is able to input information on the HARPS they are looking at; the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from .csv file**, which will grab information from any .csv file and import it into the corresponding section. It’s important that the headers on the file directly match the ones on the Remora so that it can distribute the information correctly.
+
+
 
 
 
