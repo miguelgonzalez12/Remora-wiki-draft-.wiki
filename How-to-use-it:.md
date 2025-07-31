@@ -43,7 +43,7 @@ The picture above shows what a correctly formatted csv. file should look like. I
 
 If you look next to the Metadata Compiler you will see another tab, **Compute HMD**. This is where you can input which data you are using as well as where your data output goes.
 
-![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/ComputeHMD.PNG)
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/ComputeHMD790'.PNG)
 
 This is what the Compute HMD section looks like on the Remora. Just like the Metadata compiler I will give some background on what each heading means. 
 
@@ -75,6 +75,8 @@ This is what the Compute HMD section looks like on the Remora. Just like the Met
 Once the user is finished correctly filling in the information on TriHyb, the final step is to compute the data. 
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/computehmdbox.png)
+
+Once you click the **Compute HMD** button at the bottom of the page, the program will start to run. The data being computed is transferred into the folder selected from the output directory. 
 
 
  
