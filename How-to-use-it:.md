@@ -47,7 +47,7 @@ If you look next to the Metadata Compiler you will see another tab, **Compute HM
 
 This is what the Compute HMD section looks like on the Remora. Just like the Metadata compiler I will give some background on what each heading means. 
 
-* **Input Directory:** The input directory is where you pick a file to pull data from. You can either pull data from a full deployment or you can look at individual time frames of data. Each deployment file has multiple “disk” that contain data from different timeframes. For example, if I wanted to look at a time frame from October to November 2023 I would pick CINMS_B_49_disk01 because it has data from September 27, 2023 until November 13, 2023. However, if you want to look at a full deployment of data you can check the **Search Subfolders** box on the top right. This will have the program gather all the data from the deployment rather than just one disk. 
+* **Input Directory:** The input directory is where you pick a file to pull data from. You can either pull data from a full deployment or examine individual time frames of data. Each deployment file has multiple “disks” that contain data from different timeframes. For example, if I wanted to look at a time frame from October to November 2023, I would pick CINMS_B_49_disk01 because it has data from September 27, 2023, until November 13, 2023. However, if you want to look at a full deployment of data, you can check the Search Subfolders box on the top right. This will have the program gather all the data from the deployment rather than just one disk.
 
 * **Filename Pattern:**
 
