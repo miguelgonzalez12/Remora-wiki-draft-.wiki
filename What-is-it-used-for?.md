@@ -11,9 +11,9 @@ This is an example of a spectrogram (Figure 1) generated using the TriHyb Remora
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/031724spectragraph.PNG)
 
-<sub> **Figure 2: Shows a day where a lot of ships passed by our site on March 19, 2024.** FIX NOT RIGHT GRAPH
+<sub> **Figure 2: Shows a day where a lot of ships passed by our site on March 19, 2024.** 
 
-This is another example graph (Figure 2), the data shows that on March 27, 2024 there were about 11 ships that passed the Channel Islands. Imagine if you heard that many airplanes pass by you each day. How can you be productive when all of these ships are passing at almost every moment of the day? 
+This is another example graph (Figure 2), the data shows that on March 19, 2024 there were about 11 ships that passed the Channel Islands. Imagine if you heard that many airplanes pass by you each day. How can you be productive when all of these ships are passing at almost every moment of the day? 
 
 
 
