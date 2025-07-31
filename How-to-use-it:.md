@@ -71,7 +71,8 @@ This is what the Compute HMD section looks like on the Remora. Just like the Met
 
 * **Minimum Effort for Minute Bin(%):**
 
-
+### Step 3: Computing HMD
+Once the user is finished correctly filling in the information on TriHyb, the final step is to compute the data. 
 
 
 
