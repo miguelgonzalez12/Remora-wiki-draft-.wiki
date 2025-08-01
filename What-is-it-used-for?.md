@@ -22,3 +22,12 @@ This is another example graph (Figure 2), the data shows that on March 19, 2024 
 <sub> **Figure 3: Shows a line graph that was created using the PSD averages from the remora. It shows average psd levels from our first CINMS deployment.** 
 
 In Figure 3, we show an example of a line graph created from the average Power Spectral Density (PSD) data produced by the Remora. The graph is plotted with frequency (Hz) on the x-axis and PSD levels on the y-axis. We typically focus on lower frequencies (10–100 Hz), as these are the frequencies commonly produced by ships. Additionally, blue whales also vocalize within these lower frequencies. As shown on the graph, the PSD levels are higher in the lower frequency range (left side), indicating stronger signals in that range.
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/LONGTERM_SPECTRA.PNG)
+
+<sub>**Figure 4: Shows a long-term spectrogram that was calculated using a year's worth of data, which was computed using TriHyb.**
+
+Figure 4 provides another example of why TriHyb was developed. The graph is a spectrogram generated from data collected at our CINMS_B site, spanning from October 2023 to January 2025. It shows consistently high average PSD levels throughout the year, indicating frequent loud noise near the site.
+
+
+
