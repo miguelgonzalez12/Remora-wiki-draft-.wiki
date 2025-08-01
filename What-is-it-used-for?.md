@@ -29,5 +29,11 @@ In Figure 3, we show an example of a line graph created from the average Power S
 
 Figure 4 provides another example of why TriHyb was developed. The graph is a spectrogram generated from data collected at our CINMS_B site, spanning from October 2023 to January 2025. It shows consistently high average PSD levels throughout the year, indicating frequent loud noise near the site.
 
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/HZ_GRAPH_LONGTERM.PNG)
+
+<sub>**Figure 5: Shows long term average PSD levels at different frequencies with data gathered through TriHyb.**
+
+Lastly, Figure 5 shows the average PSD levels at different frequencies. This is useful for analyzing PSD at specific frequencies. For example, ships typically generate noise around 63 Hz, so we can use the graph to assess how often ships produce noise or to determine the average PSD level throughout the year.
+
 
 
